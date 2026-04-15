@@ -1,0 +1,10 @@
+node_modules/ 
+.idea/ 
+*.log 
+.DS_Store 
+target/ 
+.mvn/ 
+frontend/node_modules/ 
+frontend/.idea/ 
+backend/target/ 
+backend/.idea/ 
