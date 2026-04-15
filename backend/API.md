@@ -1,0 +1,6 @@
+"# API Documentation" 
+"## Recipe Endpoints" 
+"- GET /api/recipes - Get all recipes" 
+"- POST /api/recipes - Create new recipe" 
+"- PUT /api/recipes/{id} - Update recipe" 
+"- DELETE /api/recipes/{id} - Delete recipe" 
